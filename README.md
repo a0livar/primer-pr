@@ -10,6 +10,6 @@ Run the greeter script:
 python greeter.py World
 ```
 
-## Fuctions
+## Functions
 
 - `greet(name)` — returns a greeting string for the given name.
